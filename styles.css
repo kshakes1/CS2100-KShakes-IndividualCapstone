@@ -42,20 +42,7 @@
 
    }
 
-/* global variables for the background images of the pokemon cards */
-:root {
-
-    --normalImg: ;   --fireImg: ;     --waterImg: ;
-    --electricImg: ; --grassImg: ;    --iceImg: ;
-    --fightingImg: ; --poisonImg: ;   --groundImg: ;
-    --flyingImg: ;   --psychicImg: ;  --bugImg: ;
-    --rockImg: ;     --ghostImg: ;    --dragonImg: ;
-    --darkImg: ;     --steelImg: ;    --fairyImg: ;
-
-}
-
-
-*
+*,
 *::before,
 *::after {
 
@@ -270,7 +257,7 @@ fieldset {
 fieldset input{
 
     padding: 10px;
-    border: 2 solid black;
+    border: 2px solid black;
 
 }
 

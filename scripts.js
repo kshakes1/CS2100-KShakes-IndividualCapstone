@@ -103,6 +103,8 @@ openBoxButton.addEventListener("click", async () => {
 
     }
 
+    openBoxButton.disabled = true;
+
     const pokemonId = getRandomNumber(1025);
     const isShiny = getRandomNumber(2) === 1; // shiny odds calculator
     const url = `https://pokeapi.co/api/v2/pokemon/${pokemonId}`;
@@ -125,6 +127,8 @@ openBoxButton.addEventListener("click", async () => {
     collection.push({id: data.id, shiny: isShiny});
     localStorage.setItem("collection", JSON.stringify(collection));
     localStorage.setItem("lastOpened", new Date().toDateString());
+
+    openBoxButton.disabled = false;
 
     if (!TESTING) {
 

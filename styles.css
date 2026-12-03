@@ -83,7 +83,6 @@ h1 {
     border: none;
     padding: 0;
     cursor: pointer;
-    outline: inherit;
     height: 100%;
     padding: 10px;
 
@@ -102,7 +101,6 @@ h1 {
     background: none;
     padding: 0;
     cursor: pointer;
-    outline: inherit;
     padding: 15px 20px;
     border-radius: 5px;
     font-family: myFonts;
@@ -234,7 +232,7 @@ fieldset {
     flex-direction: column;
     text-transform: capitalize;
     gap:5px;
-    color: rgb(0 0 0 / 50%)
+    color: #595959;
 
 }
 

@@ -304,6 +304,17 @@ function createCard(data, isShiny) {
 
     card.append(sprite, name, id, type);
 
+    
+    if (isShiny) {
+
+    const shiny = document.createElement("p");
+    shiny.classList.add("card-shiny");
+    shiny.textContent = "✨ Shiny";
+    card.append(shiny);
+    card.classList.add("shiny");
+
+    }
+
     const typeNames = data.types.map(t => t.type.name);
     card.style.setProperty("--type-1", `var(--${typeNames[0]})`);
     card.style.setProperty("--type-2", `var(--${typeNames[1] || typeNames[0]})`);

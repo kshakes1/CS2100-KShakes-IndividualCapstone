@@ -32,6 +32,7 @@
                 <li><button data-screen="collection-screen">Collection</button></li>
                 <li><button data-screen="open-box-screen">Open Box</button></li>
                 <li><button data-screen="library-screen">Library</button></li>
+                <li><button data-screen="trainer-screen">Trainer Profile</button></li>
 
             </ul>
 
@@ -197,6 +198,49 @@
 
                 <button id="library-load-more-button">Load More</button>
 
+            </section>
+
+            <section id="trainer-screen" class="hide screen">
+                <h1>Trainer Profile</h1>
+                <form id="trainer-form" novalidate>
+                    <div>
+                        <label for="trainer-name">Trainer Name</label>
+                        <input type="text" id="trainer-name">
+                        <p id="trainer-name-error"></p>
+                    </div>
+                    <div>
+                        <label for="trainer-type">Favourite Type</label>
+                        <select id="trainer-type">
+                            <option value="">Choose a type</option>
+                            <option value="normal">Normal</option>
+                            <option value="fire">Fire</option>
+                            <option value="water">Water</option>
+                            <option value="grass">Grass</option>
+                            <option value="electric">Electric</option>
+                            <option value="ice">Ice</option>
+                            <option value="fighting">Fighting</option>
+                            <option value="poison">Poison</option>
+                            <option value="ground">Ground</option>
+                            <option value="flying">Flying</option>
+                            <option value="psychic">Psychic</option>
+                            <option value="bug">Bug</option>
+                            <option value="rock">Rock</option>
+                            <option value="ghost">Ghost</option>
+                            <option value="dragon">Dragon</option>
+                            <option value="dark">Dark</option>
+                            <option value="steel">Steel</option>
+                            <option value="fairy">Fairy</option>
+                        </select>
+                        <p id="trainer-type-error"></p>
+                    </div>
+                    <div>
+                        <label for="trainer-id">Trainer ID</label>
+                        <input type="text" id="trainer-id" inputmode="numeric">
+                        <p id="trainer-id-error"></p>
+                    </div>
+                    <button type="submit">Save Profile</button>
+                    <p id="trainer-success"></p>
+                </form>
             </section>
 
         </main>

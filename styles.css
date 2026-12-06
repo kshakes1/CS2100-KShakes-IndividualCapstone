@@ -114,7 +114,6 @@ h1 {
 
 #hero {
 
-    /* border: 2px dotted black; */
     justify-content: center;
     display: flex;
 
@@ -122,7 +121,6 @@ h1 {
 
 nav {
 
-    /* border: 2px dotted black; */
     display: flex;
     justify-content: center;
 
@@ -156,7 +154,6 @@ nav ul{
     justify-content: space-around;
     width: 100%;
     padding-left: 0;
-    /* border: 2px dotted black; */
 
 }
 
@@ -170,7 +167,6 @@ nav ul{
 
     display: flex;
     flex-direction: column;
-    border: 2px dotted black;
     align-items: center;
     gap: 20px;
 
@@ -199,7 +195,7 @@ nav ul{
     width: 90%;
     max-width: 500px;
     padding: 10px;
-    border: 2px dotted black;
+    text-transform: capitalize;
 
 }
 
@@ -209,12 +205,6 @@ nav ul{
     height: 100px;
     flex-shrink: 0;
     background-color: black;
-
-}
-
-#result-card {
-
-    text-transform: capitalize;
 
 }
 

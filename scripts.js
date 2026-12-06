@@ -127,7 +127,7 @@ openBoxButton.addEventListener("click", async () => {
         openBoxMessage.textContent = "";
 
         const pokemonId = getRandomNumber(1025);
-        const isShiny = getRandomNumber(2) === 1; // shiny odds calculator
+        const isShiny = getRandomNumber(TESTING ? 2 : 50) === 1; // 1 in 2 while testing, 1 in 50 for real
         const url = `https://pokeapi.co/api/v2/pokemon/${pokemonId}`;
 
         const response = await fetch(url);

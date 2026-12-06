@@ -154,6 +154,8 @@ openBoxButton.addEventListener("click", async () => {
  */
 trainerForm.addEventListener("submit", (event) => {
 
+    //name
+
     event.preventDefault();
     const name = trainerName.value.trim();
 
@@ -171,6 +173,8 @@ trainerForm.addEventListener("submit", (event) => {
 
     }
 
+    //type
+
     const type = trainerType.value;
 
     if (type === "") {
@@ -180,6 +184,24 @@ trainerForm.addEventListener("submit", (event) => {
     } else {
 
         trainerTypeError.textContent = "";
+
+    }
+
+    //id
+
+    const id = trainerId.value.trim();
+
+    if (id === "") {
+
+        trainerIdError.textContent = "Please enter a trainer ID!";
+
+    } else if (!/^\d{6}$/.test(id)) {
+
+      trainerIdError.textContent = "Trainer ID must be exactly 6 digits!";
+        
+    } else {
+
+        trainerIdError.textContent = "";
 
     }
 

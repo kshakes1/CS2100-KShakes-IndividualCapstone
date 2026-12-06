@@ -300,9 +300,13 @@ fieldset select{
 
 .card img {
 
-    height: 50%;
+    height: auto;
     width: 50%;
+    aspect-ratio: 1;
     object-fit: contain;
+    background: radial-gradient(circle, #ffffff 0%, var(--type-1) 75%);
+    border-radius: 50%;
+    padding: 8px;
 
 }
 

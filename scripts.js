@@ -116,30 +116,48 @@ openBoxButton.addEventListener("click", async () => {
 
     openBoxButton.disabled = true;
 
-    const pokemonId = getRandomNumber(1025);
-    const isShiny = getRandomNumber(2) === 1; // shiny odds calculator
-    const url = `https://pokeapi.co/api/v2/pokemon/${pokemonId}`;
-    const response = await fetch(url);
-    const data = await response.json();
+    try {
 
-    pokemonName.textContent = data.name;
-    pokemonDexId.textContent = data.id;
-    pokemonType.textContent = data.types.map(t => t.type.name).join(", ");
-    pokemonShiny.textContent = isShiny ? "Yes" : "No";
+        openBoxMessage.textContent = "";
 
-    resultCardImage.src = isShiny 
-                        ? data.sprites.other.home.front_shiny || data.sprites.front_shiny
-                        : data.sprites.other.home.front_default || data.sprites.front_default;
-    resultCardImage.alt = isShiny
-                        ? `shiny ${data.name}`
-                        : data.name;
+        const pokemonId = getRandomNumber(1025);
+        const isShiny = getRandomNumber(2) === 1; // shiny odds calculator
+        const url = `https://pokeapi.co/api/v2/pokemon/${pokemonId}`;
 
-    // saves data in collection and local storage
-    collection.push({id: data.id, shiny: isShiny});
-    localStorage.setItem("collection", JSON.stringify(collection));
-    localStorage.setItem("lastOpened", new Date().toDateString());
+        const response = await fetch(url);
+        if (!response.ok) {
+            throw new Error("PokeAPI error: " + response.status);
+        }
 
-    openBoxButton.disabled = false;
+        const data = await response.json();
+
+        pokemonName.textContent = data.name;
+        pokemonDexId.textContent = data.id;
+        pokemonType.textContent = data.types.map(t => t.type.name).join(", ");
+        pokemonShiny.textContent = isShiny ? "Yes" : "No";
+
+        resultCardImage.src = isShiny 
+                            ? data.sprites.other.home.front_shiny || data.sprites.front_shiny
+                            : data.sprites.other.home.front_default || data.sprites.front_default;
+        resultCardImage.alt = isShiny
+                            ? `shiny ${data.name}`
+                            : data.name;
+
+        // saves data in collection and local storage
+        collection.push({id: data.id, shiny: isShiny});
+        localStorage.setItem("collection", JSON.stringify(collection));
+        localStorage.setItem("lastOpened", new Date().toDateString());
+
+    } catch (error) {
+
+        console.error(error);
+        openBoxMessage.textContent = "Couldn't open the box. Check your connection and try again!";
+
+    } finally {
+
+        openBoxButton.disabled = false;
+
+    }
 
     if (!TESTING) {
 

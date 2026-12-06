@@ -71,6 +71,16 @@ const trainerNameError = document.getElementById("trainer-name-error");
 const trainerTypeError = document.getElementById("trainer-type-error");
 const trainerIdError = document.getElementById("trainer-id-error");
 const trainerSuccess = document.getElementById("trainer-success");
+const savedTrainer = localStorage.getItem("trainer");
+
+if (savedTrainer) {
+
+    const trainer = JSON.parse(savedTrainer);
+    trainerName.value = trainer.name;
+    trainerType.value = trainer.type;
+    trainerId.value = trainer.id;
+
+}
 
 /**
  * hides each screen when correlating button is clicked

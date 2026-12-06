@@ -54,6 +54,12 @@ const collection = savedCollection ? JSON.parse(savedCollection) : [];
 const TESTING = true;
 const openBoxMessage = document.getElementById("open-box-message");
 
+if (!TESTING && hasOpenedToday()) {
+
+    lockOpenBox();
+
+}
+
 // variables for trainer profile form
 
 const trainerForm = document.getElementById("trainer-form");
@@ -159,7 +165,7 @@ openBoxButton.addEventListener("click", async () => {
 
     }
 
-    if (!TESTING) {
+    if (!TESTING && hasOpenedToday()) {
 
         lockOpenBox();
 

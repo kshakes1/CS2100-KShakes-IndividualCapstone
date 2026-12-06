@@ -54,6 +54,17 @@ const collection = savedCollection ? JSON.parse(savedCollection) : [];
 const TESTING = true;
 const openBoxMessage = document.getElementById("open-box-message");
 
+// variables for trainer profile form
+
+const trainerForm = document.getElementById("trainer-form");
+const trainerName = document.getElementById("trainer-name");
+const trainerType = document.getElementById("trainer-type");
+const trainerId = document.getElementById("trainer-id");
+const trainerNameError = document.getElementById("trainer-name-error");
+const trainerTypeError = document.getElementById("trainer-type-error");
+const trainerIdError = document.getElementById("trainer-id-error");
+const trainerSuccess = document.getElementById("trainer-success");
+
 /**
  * hides each screen when correlating button is clicked
  */
@@ -138,7 +149,15 @@ openBoxButton.addEventListener("click", async () => {
 
 });
 
+/**
+ * validates trainer form on submit
+ */
+trainerForm.addEventListener("submit", (event) => {
 
+    event.preventDefault();
+    console.log("form submitted");
+
+});
 
 /**
  * returns a random number from 1 to max, inclusive

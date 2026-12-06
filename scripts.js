@@ -155,7 +155,21 @@ openBoxButton.addEventListener("click", async () => {
 trainerForm.addEventListener("submit", (event) => {
 
     event.preventDefault();
-    console.log("form submitted");
+    const name = trainerName.value.trim();
+
+    if (name === "") {
+
+        trainerNameError.textContent = "Please enter a name!";
+
+    } else if (name.length < 3 || name.length > 15) {
+
+        trainerNameError.textContent = "Name must be between 3-15 characters!";
+
+    } else {
+
+        trainerNameError.textContent = "";
+
+    }
 
 });
 

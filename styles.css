@@ -343,3 +343,52 @@ fieldset select{
     color: #b00020;
 
 }
+
+#trainer-form {
+
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    width: 90%;
+    max-width: 400px;
+    margin: 0 auto;
+
+}
+
+#trainer-form div {
+
+    display: flex;
+    flex-direction: column;
+    gap: 5px;
+
+}
+
+#trainer-form p {
+
+    margin: 0;
+    min-height: 1.2em;
+
+}
+
+#trainer-form input,
+#trainer-form select {
+
+    padding: 10px;
+    font-size: 1rem;
+    border: 2px solid #ccc;
+    border-radius: 8px;
+
+}
+
+#trainer-form button {
+
+    padding: 12px;
+    font-size: 1rem;
+    font-weight: bold;
+    color: white;
+    background-color: #3b4cca;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+
+}

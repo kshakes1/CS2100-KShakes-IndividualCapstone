@@ -283,9 +283,12 @@ fieldset select{
     justify-content: center;
     align-items: center;
     gap: 10px;
-    border-radius: 5px;
+    border-radius: 14px;
     aspect-ratio: 5/7 ;
     background: linear-gradient(135deg, var(--type-1) 50%, var(--type-2)50%);
+    border: 8px solid #f5d76e;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+    padding: 12px;
 
 }
 

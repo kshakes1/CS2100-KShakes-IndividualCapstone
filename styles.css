@@ -403,7 +403,7 @@ fieldset select{
 
 }
 
-#trainer-form button {
+#trainer-form button, #open-box-button {
 
     padding: 12px;
     font-size: 1rem;
@@ -413,6 +413,13 @@ fieldset select{
     border: none;
     border-radius: 8px;
     cursor: pointer;
+
+}
+
+#open-box-button:disabled {
+
+    background-color: #888888;
+    cursor: not-allowed;
 
 }
 

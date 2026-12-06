@@ -6,6 +6,7 @@ const pokemonType = document.getElementById('pokemon-type');
 const pokemonShiny = document.getElementById('shiny-value');
 const openBoxButton = document.getElementById('open-box-button');
 const resultCardImage = document.getElementById('result-card-photo');
+const resultCard = document.getElementById("result-card");
 
 // variables  and listeners for collection screen
 
@@ -148,6 +149,7 @@ openBoxButton.addEventListener("click", async () => {
         resultCardImage.alt = isShiny
                             ? `shiny ${data.name}`
                             : data.name;
+        resultCard.classList.remove("hide");
 
         // saves data in collection and local storage
         collection.push({id: data.id, shiny: isShiny});

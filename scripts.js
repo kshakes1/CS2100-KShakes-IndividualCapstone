@@ -171,6 +171,18 @@ trainerForm.addEventListener("submit", (event) => {
 
     }
 
+    const type = trainerType.value;
+
+    if (type === "") {
+
+        trainerTypeError.textContent = "Please choose a favourite type!";
+
+    } else {
+
+        trainerTypeError.textContent = "";
+
+    }
+
 });
 
 /**

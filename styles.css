@@ -196,15 +196,7 @@ nav ul{
 
 #result-card {
 
-    display: flex;
-    flex-wrap: wrap;
-    justify-content: center;
-    align-items: center;
-    gap: 10px;
-    width: 90%;
-    max-width: 500px;
-    padding: 10px;
-    text-transform: capitalize;
+    width: 220px;
 
 }
 
@@ -214,13 +206,6 @@ nav ul{
     height: 100px;
     flex-shrink: 0;
     background-color: black;
-
-}
-
-fieldset {
-
-    border: 1px solid;
-    border-radius: 10px;
 
 }
 

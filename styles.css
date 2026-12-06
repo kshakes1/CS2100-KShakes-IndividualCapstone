@@ -116,6 +116,8 @@ h1 {
 
     justify-content: center;
     display: flex;
+    flex-direction: column;
+    align-items: center;
 
 }
 
@@ -129,8 +131,9 @@ nav {
 
 #hero img {
 
-    width: 400px;
-    height: 400px;
+    width: 100%;
+    max-width: 400px;
+    height: auto;
 
 }
 
@@ -262,6 +265,7 @@ fieldset select{
     padding: 25px;
     width: 90%;
     gap: 10px;
+    flex-wrap: wrap;
 
 }
 
@@ -270,7 +274,7 @@ fieldset select{
     list-style-type: none;
     padding: 20px;
     display: grid;
-    grid-template-columns: 1fr 1fr 1fr;
+    grid-template-columns: repeat(auto-fill, minmax(130px, 1fr));
     gap: 20px;
     text-align: center;
 
@@ -302,7 +306,7 @@ fieldset select{
 .card img {
 
     height: auto;
-    width: 50%;
+    width: 70%;
     aspect-ratio: 1;
     object-fit: contain;
     background: radial-gradient(circle, #ffffff 0%, var(--type-1) 75%);
@@ -321,7 +325,20 @@ fieldset select{
 
     text-transform: capitalize;
     font-weight: bold;
-    font-size: 1.1rem;
+    font-size: 0.95rem;
+    position: absolute;
+    top: 10px;
+    left: 12px;
+
+}
+
+.card-id {
+
+    position: absolute;
+    top: 10px;
+    right: 12px;
+    font-size: 0.85rem;
+    font-weight: bold;
 
 }
 
@@ -390,5 +407,15 @@ fieldset select{
     border: none;
     border-radius: 8px;
     cursor: pointer;
+
+}
+
+@media (min-width: 768px) {
+
+    .displaybox {
+
+        grid-template-columns: repeat(auto-fill, minmax(190px, 1fr));
+
+    }
 
 }

@@ -303,7 +303,9 @@ function createCard(data, isShiny) {
 
     const type = document.createElement("p");
     type.classList.add("card-type");
-    type.textContent = data.types.map(t => t.type.name).join(", ");
+    type.textContent = data.types.map (t => 
+        t.type.name[0].toUpperCase() + 
+        t.type.name.slice(1)).join(", ");
 
     card.append(sprite, name, id, type);
 

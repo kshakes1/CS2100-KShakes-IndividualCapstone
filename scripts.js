@@ -205,6 +205,19 @@ trainerForm.addEventListener("submit", (event) => {
 
     }
 
+    // success
+
+    if (trainerNameError.textContent === "" && trainerIdError.textContent === "" && trainerTypeError.textContent === "") {
+
+        trainerSuccess.textContent = "Profile Saved!";
+        localStorage.setItem("trainer", JSON.stringify({name: name, type: type, id: id}));
+
+    } else {
+
+        trainerSuccess.textContent = "";
+        
+    }
+
 });
 
 /**

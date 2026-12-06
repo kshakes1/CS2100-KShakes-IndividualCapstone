@@ -331,3 +331,8 @@ fieldset select{
 
 }
 
+#trainer-name-error, #trainer-type-error, #trainer-id-error {
+
+    color: #b00020;
+
+}

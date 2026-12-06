@@ -205,12 +205,12 @@
                 <form id="trainer-form" novalidate>
                     <div>
                         <label for="trainer-name">Trainer Name</label>
-                        <input type="text" id="trainer-name">
-                        <p id="trainer-name-error"></p>
+                        <input type="text" id="trainer-name" aria-describedby="trainer-name-error">
+                        <p id="trainer-name-error" aria-live="polite"></p>
                     </div>
                     <div>
                         <label for="trainer-type">Favourite Type</label>
-                        <select id="trainer-type">
+                        <select id="trainer-type" aria-describedby="trainer-type-error">
                             <option value="">Choose a type</option>
                             <option value="normal">Normal</option>
                             <option value="fire">Fire</option>
@@ -231,15 +231,15 @@
                             <option value="steel">Steel</option>
                             <option value="fairy">Fairy</option>
                         </select>
-                        <p id="trainer-type-error"></p>
+                        <p id="trainer-type-error" aria-live="polite"></p>
                     </div>
                     <div>
                         <label for="trainer-id">Trainer ID</label>
-                        <input type="text" id="trainer-id" inputmode="numeric">
-                        <p id="trainer-id-error"></p>
+                        <input type="text" id="trainer-id" inputmode="numeric" aria-describedby="trainer-id-error">
+                        <p id="trainer-id-error" aria-live="polite"></p>
                     </div>
                     <button type="submit">Save Profile</button>
-                    <p id="trainer-success"></p>
+                    <p id="trainer-success" aria-live="polite"></p>
                 </form>
             </section>
 

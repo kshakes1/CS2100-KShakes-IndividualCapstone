@@ -47,7 +47,7 @@ const collection = savedCollection ? JSON.parse(savedCollection) : [];
 
 // variables for daily limit and testing
 
-const TESTING = true;
+const TESTING = false;
 const openBoxMessage = document.getElementById("open-box-message");
 
 if (!TESTING && hasOpenedToday()) {
